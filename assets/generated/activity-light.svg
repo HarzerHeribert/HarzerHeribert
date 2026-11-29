@@ -91,14 +91,14 @@ text{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospac
 <rect x="311.0" y="149" width="24" height="8" fill="#ced3cd" />
 <rect x="311.0" y="136" width="24" height="8" fill="#ced3cd" />
 <rect x="344.5" y="227" width="24" height="8" fill="#006779" opacity="0.500"/>
-<rect x="344.5" y="214" width="24" height="8" fill="#ced3cd" />
+<rect x="344.5" y="214" width="24" height="8" fill="#006779" opacity="0.565"/>
 <rect x="344.5" y="201" width="24" height="8" fill="#ced3cd" />
 <rect x="344.5" y="188" width="24" height="8" fill="#ced3cd" />
 <rect x="344.5" y="175" width="24" height="8" fill="#ced3cd" />
 <rect x="344.5" y="162" width="24" height="8" fill="#ced3cd" />
 <rect x="344.5" y="149" width="24" height="8" fill="#ced3cd" />
 <rect x="344.5" y="136" width="24" height="8" fill="#ced3cd" />
-<text x="356.5" y="118" class="micro" text-anchor="middle">9</text>
+<text x="356.5" y="118" class="micro" text-anchor="middle">14</text>
 <rect x="378.0" y="227" width="24" height="8" fill="#006779" opacity="0.500"/>
 <rect x="378.0" y="214" width="24" height="8" fill="#006779" opacity="0.565"/>
 <rect x="378.0" y="201" width="24" height="8" fill="#ced3cd" />
@@ -143,7 +143,7 @@ text{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospac
 <rect x="512.0" y="162" width="24" height="8" fill="#ced3cd" />
 <rect x="512.0" y="149" width="24" height="8" fill="#ced3cd" />
 <rect x="512.0" y="136" width="24" height="8" fill="#ced3cd" />
-<text x="524.0" y="118" class="micro" text-anchor="middle">35</text>
+<text x="524.0" y="118" class="micro" text-anchor="middle">33</text>
 <rect x="545.5" y="227" width="24" height="8" fill="#006779" opacity="0.500"/>
 <rect x="545.5" y="214" width="24" height="8" fill="#ced3cd" />
 <rect x="545.5" y="201" width="24" height="8" fill="#ced3cd" />
@@ -161,7 +161,7 @@ text{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospac
 <rect x="579.0" y="162" width="24" height="8" fill="#ced3cd" />
 <rect x="579.0" y="149" width="24" height="8" fill="#ced3cd" />
 <rect x="579.0" y="136" width="24" height="8" fill="#ced3cd" />
-<text x="591.0" y="118" class="micro" text-anchor="middle">33</text>
+<text x="591.0" y="118" class="micro" text-anchor="middle">30</text>
 <rect x="612.5" y="227" width="24" height="8" fill="#006779" opacity="0.500"/>
 <rect x="612.5" y="214" width="24" height="8" fill="#006779" opacity="0.565"/>
 <rect x="612.5" y="201" width="24" height="8" fill="#006779" opacity="0.630"/>
