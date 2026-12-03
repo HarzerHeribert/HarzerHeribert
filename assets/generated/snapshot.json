@@ -1090,24 +1090,6 @@
       "sourceVisibility": "public"
     },
     {
-      "at": "2026-11-17T01:03:42Z",
-      "id": "27450634207",
-      "kind": "create",
-      "repo": "Tasktap",
-      "sourceType": "event",
-      "sourceUrl": "https://github.com/HarzerHeribert/Tasktap",
-      "sourceVisibility": "public"
-    },
-    {
-      "at": "2026-11-17T01:10:04Z",
-      "id": "27451312431",
-      "kind": "push",
-      "repo": "Tasktap",
-      "sourceType": "event",
-      "sourceUrl": "https://github.com/HarzerHeribert/Tasktap",
-      "sourceVisibility": "public"
-    },
-    {
       "at": "2026-11-17T01:36:46Z",
       "id": "27452145222",
       "kind": "push",
@@ -1144,26 +1126,8 @@
       "sourceVisibility": "public"
     },
     {
-      "at": "2026-11-17T03:08:04Z",
-      "id": "27440779436",
-      "kind": "push",
-      "repo": "Tasktap",
-      "sourceType": "event",
-      "sourceUrl": "https://github.com/HarzerHeribert/Tasktap",
-      "sourceVisibility": "public"
-    },
-    {
       "at": "2026-11-17T03:15:41Z",
       "id": "27522236491",
-      "kind": "push",
-      "repo": "Tasktap",
-      "sourceType": "event",
-      "sourceUrl": "https://github.com/HarzerHeribert/Tasktap",
-      "sourceVisibility": "public"
-    },
-    {
-      "at": "2026-11-17T03:23:34Z",
-      "id": "27441841743",
       "kind": "push",
       "repo": "Tasktap",
       "sourceType": "event",
@@ -1198,26 +1162,8 @@
       "sourceVisibility": "public"
     },
     {
-      "at": "2026-11-17T04:00:42Z",
-      "id": "27445057227",
-      "kind": "push",
-      "repo": "Tasktap",
-      "sourceType": "event",
-      "sourceUrl": "https://github.com/HarzerHeribert/Tasktap",
-      "sourceVisibility": "public"
-    },
-    {
       "at": "2026-11-17T04:03:33Z",
       "id": "27481394200",
-      "kind": "push",
-      "repo": "Tasktap",
-      "sourceType": "event",
-      "sourceUrl": "https://github.com/HarzerHeribert/Tasktap",
-      "sourceVisibility": "public"
-    },
-    {
-      "at": "2026-11-17T04:06:24Z",
-      "id": "27441034721",
       "kind": "push",
       "repo": "Tasktap",
       "sourceType": "event",
@@ -1234,26 +1180,8 @@
       "sourceVisibility": "public"
     },
     {
-      "at": "2026-11-17T04:10:56Z",
-      "id": "27441515264",
-      "kind": "push",
-      "repo": "Tasktap",
-      "sourceType": "event",
-      "sourceUrl": "https://github.com/HarzerHeribert/Tasktap",
-      "sourceVisibility": "public"
-    },
-    {
       "at": "2026-11-17T04:21:46Z",
       "id": "27466959177",
-      "kind": "push",
-      "repo": "Tasktap",
-      "sourceType": "event",
-      "sourceUrl": "https://github.com/HarzerHeribert/Tasktap",
-      "sourceVisibility": "public"
-    },
-    {
-      "at": "2026-11-17T04:51:58Z",
-      "id": "27449674852",
       "kind": "push",
       "repo": "Tasktap",
       "sourceType": "event",
@@ -1281,15 +1209,6 @@
     {
       "at": "2026-11-17T05:40:15Z",
       "id": "27473530822",
-      "kind": "push",
-      "repo": "Tasktap",
-      "sourceType": "event",
-      "sourceUrl": "https://github.com/HarzerHeribert/Tasktap",
-      "sourceVisibility": "public"
-    },
-    {
-      "at": "2026-11-17T05:53:19Z",
-      "id": "27448491405",
       "kind": "push",
       "repo": "Tasktap",
       "sourceType": "event",
@@ -2681,9 +2600,90 @@
       "sourceType": "event",
       "sourceUrl": "https://github.com/HarzerHeribert/Tasktap",
       "sourceVisibility": "public"
+    },
+    {
+      "at": "2026-12-02T04:20:13Z",
+      "id": "29021662813",
+      "kind": "create",
+      "repo": "Tasktap",
+      "sourceType": "event",
+      "sourceUrl": "https://github.com/HarzerHeribert/Tasktap",
+      "sourceVisibility": "public"
+    },
+    {
+      "at": "2026-12-02T04:22:04Z",
+      "id": "29021885201",
+      "kind": "push",
+      "repo": "Tasktap",
+      "sourceType": "event",
+      "sourceUrl": "https://github.com/HarzerHeribert/Tasktap",
+      "sourceVisibility": "public"
+    },
+    {
+      "at": "2026-12-02T06:24:16Z",
+      "id": "29017074666",
+      "kind": "push",
+      "repo": "Tasktap",
+      "sourceType": "event",
+      "sourceUrl": "https://github.com/HarzerHeribert/Tasktap",
+      "sourceVisibility": "public"
+    },
+    {
+      "at": "2026-12-02T08:13:23Z",
+      "id": "29003923893",
+      "kind": "push",
+      "repo": "Tasktap",
+      "sourceType": "event",
+      "sourceUrl": "https://github.com/HarzerHeribert/Tasktap",
+      "sourceVisibility": "public"
+    },
+    {
+      "at": "2026-12-02T08:44:06Z",
+      "id": "28998543776",
+      "kind": "push",
+      "repo": "Tasktap",
+      "sourceType": "event",
+      "sourceUrl": "https://github.com/HarzerHeribert/Tasktap",
+      "sourceVisibility": "public"
+    },
+    {
+      "at": "2026-12-02T12:29:29Z",
+      "id": "29019636515",
+      "kind": "push",
+      "repo": "Tasktap",
+      "sourceType": "event",
+      "sourceUrl": "https://github.com/HarzerHeribert/Tasktap",
+      "sourceVisibility": "public"
+    },
+    {
+      "at": "2026-12-02T14:26:15Z",
+      "id": "28939373916",
+      "kind": "push",
+      "repo": "Tasktap",
+      "sourceType": "event",
+      "sourceUrl": "https://github.com/HarzerHeribert/Tasktap",
+      "sourceVisibility": "public"
+    },
+    {
+      "at": "2026-12-02T14:55:13Z",
+      "id": "28942865681",
+      "kind": "push",
+      "repo": "Tasktap",
+      "sourceType": "event",
+      "sourceUrl": "https://github.com/HarzerHeribert/Tasktap",
+      "sourceVisibility": "public"
+    },
+    {
+      "at": "2026-12-02T15:05:43Z",
+      "id": "28938254757",
+      "kind": "push",
+      "repo": "Tasktap",
+      "sourceType": "event",
+      "sourceUrl": "https://github.com/HarzerHeribert/Tasktap",
+      "sourceVisibility": "public"
     }
   ],
-  "generated": "2026-12-02T05:33:37Z",
+  "generated": "2026-12-03T17:31:42Z",
   "releases": [
     {
       "at": "2026-09-06T05:03:01Z",
@@ -3782,6 +3782,24 @@
       "sourceUrl": "https://github.com/HarzerHeribert/sterna/releases/tag/v0.1.0-pre.88",
       "sourceVisibility": "public",
       "tag": "v0.1.0-pre.88"
+    },
+    {
+      "at": "2026-12-02T06:49:56Z",
+      "id": "465917579",
+      "repo": "sterna",
+      "sourceType": "release",
+      "sourceUrl": "https://github.com/HarzerHeribert/sterna/releases/tag/v0.1.0-pre.89",
+      "sourceVisibility": "public",
+      "tag": "v0.1.0-pre.89"
+    },
+    {
+      "at": "2026-12-03T06:51:57Z",
+      "id": "467357264",
+      "repo": "sterna",
+      "sourceType": "release",
+      "sourceUrl": "https://github.com/HarzerHeribert/sterna/releases/tag/v0.1.0-pre.90",
+      "sourceVisibility": "public",
+      "tag": "v0.1.0-pre.90"
     }
   ],
   "renderer": "1.0.0",
@@ -3868,7 +3886,7 @@
       },
       "name": "HarzerHeribert",
       "primaryLanguage": "Python",
-      "pushedAt": "2026-12-01T05:34:12Z",
+      "pushedAt": "2026-12-02T05:33:54Z",
       "sourceType": "repository",
       "sourceUrl": "https://github.com/HarzerHeribert/HarzerHeribert",
       "sourceVisibility": "public",
@@ -3928,7 +3946,7 @@
       },
       "name": "sterna",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-01T06:42:41Z",
+      "pushedAt": "2026-12-03T06:43:31Z",
       "sourceType": "repository",
       "sourceUrl": "https://github.com/HarzerHeribert/sterna",
       "sourceVisibility": "public",
@@ -3955,20 +3973,20 @@
       "description": "A Canvas for your AI Agents to express their plans and keep you in the loop",
       "languages": {
         "C++": 17832,
-        "CSS": 361009,
-        "HTML": 772354,
-        "JavaScript": 1991345,
+        "CSS": 462617,
+        "HTML": 778611,
+        "JavaScript": 2660788,
         "PowerShell": 261396,
         "Python": 105983,
-        "Ruby": 21802,
-        "Rust": 4016642,
-        "Shell": 267333,
+        "Ruby": 22645,
+        "Rust": 4608666,
+        "Shell": 268186,
         "Swift": 44974,
-        "TypeScript": 1354976
+        "TypeScript": 1971144
       },
       "name": "Tasktap",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-02T05:27:44Z",
+      "pushedAt": "2026-12-03T15:15:52Z",
       "sourceType": "repository",
       "sourceUrl": "https://github.com/HarzerHeribert/Tasktap",
       "sourceVisibility": "public",
@@ -4003,7 +4021,7 @@
       ]
     }
   ],
-  "revision": "9d9afe357a85c1f15d3a27db6070ee033d1a0565",
+  "revision": "cc86897632d102396f8995c64803f6c30ba8cee1",
   "schema": 1,
   "sources": [
     {
@@ -4014,7 +4032,7 @@
     },
     {
       "authentication": "none",
-      "sha256": "822cb7b13211c0b6290e5d898804faa7ee2c1eceb2b5fe7765150dfa70441be8",
+      "sha256": "d9d3a21f27d060b64cc97e993da6175e931cae6a5fff4feccd12d57384c947d9",
       "status": 200,
       "url": "https://api.github.com/users/HarzerHeribert/repos?type=owner&per_page=100&page=1"
     },
@@ -4092,7 +4110,7 @@
     },
     {
       "authentication": "none",
-      "sha256": "689a60212a1620ad5a6035e70f6ace596ef6252c73ba51c917e360a39ddfb212",
+      "sha256": "daa619a6dbfca81d213d4d11de52b15b5d064ae0a6d702bb4c7494c3eea97d2f",
       "status": 200,
       "url": "https://api.github.com/repos/HarzerHeribert/HarzerHeribert"
     },
@@ -4146,7 +4164,7 @@
     },
     {
       "authentication": "none",
-      "sha256": "25a3b4164e7afa673babcdd8ff90259ba24366b73cc04c0cd275782e6da9f1af",
+      "sha256": "71c523d79622bf7cf525a0046322489f41e95dd7da23660e2646e0b544eae8a9",
       "status": 200,
       "url": "https://api.github.com/repos/HarzerHeribert/sterna"
     },
@@ -4158,25 +4176,25 @@
     },
     {
       "authentication": "none",
-      "sha256": "d0e7d9ff54c18f75f75e6d85a83fc9266761e122e4ffc60140450fa9f6de8d68",
+      "sha256": "0a650d778c6f9d1a7e0d15ab0fcf6c9fa2321ce77a249e515315a6094904a7e4",
       "status": 200,
       "url": "https://api.github.com/repos/HarzerHeribert/sterna/releases?per_page=100&page=1"
     },
     {
       "authentication": "none",
-      "sha256": "6163dab9ec9d53f555d9064b9c52f6d03e41d21b19525f3257b4cb228d52bb30",
+      "sha256": "b23d8fc740faca71b984acc878026c0395fde69de07728a543ff0d1a0ec1ed55",
       "status": 200,
       "url": "https://api.github.com/repos/HarzerHeribert/Tasktap"
     },
     {
       "authentication": "none",
-      "sha256": "17190983e65c900e0655ea26f90544c98ef45971d8abf162ba0e35cc2592b726",
+      "sha256": "3e4ae519ae52210471acfa9318667801844e8d8231402731cdf2de0ccc6a852a",
       "status": 200,
       "url": "https://api.github.com/repos/HarzerHeribert/Tasktap/languages"
     },
     {
       "authentication": "none",
-      "sha256": "a0c882033bc0c8fad8c202054adc62f0a076f78c8ea5630bcfa2d146691fbb63",
+      "sha256": "d1c5a8d76588585ad488778db6c9dc4503dbad1737f386c29f967f435c949dd0",
       "status": 200,
       "url": "https://api.github.com/repos/HarzerHeribert/Tasktap/releases?per_page=100&page=1"
     },
@@ -4200,13 +4218,13 @@
     },
     {
       "authentication": "none",
-      "sha256": "b1cfd3366909f038791cc824eae6c5d9fc0d6eeab09a254a9b6646fd4893b596",
+      "sha256": "95009de2de22ba05cec52502036787ef257416236d27208cd801a970f824f5dc",
       "status": 200,
       "url": "https://api.github.com/users/HarzerHeribert/events/public?per_page=100&page=1"
     },
     {
       "authentication": "none",
-      "sha256": "4f16734c649c60f54866e0fe2ccc1fb45c0c9b80ea40eab81737f5e08f2ac81a",
+      "sha256": "db74700cd5cbdb043d29b13389326e1496fe5de832ef68e11cc242193f55d7cb",
       "status": 200,
       "url": "https://api.github.com/users/HarzerHeribert/events/public?per_page=100&page=2"
     },
