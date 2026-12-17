@@ -82,7 +82,7 @@
       "sourceVisibility": "public"
     }
   ],
-  "generated": "2026-12-17T05:26:56Z",
+  "generated": "2026-12-17T17:26:17Z",
   "releases": [
     {
       "at": "2026-09-06T05:03:01Z",
@@ -1154,6 +1154,15 @@
       "sourceUrl": "https://github.com/HarzerHeribert/sterna/releases/tag/v0.1.0-pre.99",
       "sourceVisibility": "public",
       "tag": "v0.1.0-pre.99"
+    },
+    {
+      "at": "2026-12-17T06:36:56Z",
+      "id": "485935841",
+      "repo": "sterna",
+      "sourceType": "release",
+      "sourceUrl": "https://github.com/HarzerHeribert/sterna/releases/tag/v0.1.0-pre.100",
+      "sourceVisibility": "public",
+      "tag": "v0.1.0-pre.100"
     }
   ],
   "renderer": "1.0.0",
@@ -1260,7 +1269,7 @@
       },
       "name": "HarzerHeribert",
       "primaryLanguage": "Python",
-      "pushedAt": "2026-12-16T05:26:58Z",
+      "pushedAt": "2026-12-17T05:27:14Z",
       "sourceType": "repository",
       "sourceUrl": "https://github.com/HarzerHeribert/HarzerHeribert",
       "sourceVisibility": "public",
@@ -1320,7 +1329,7 @@
       },
       "name": "sterna",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-16T06:27:45Z",
+      "pushedAt": "2026-12-17T06:29:00Z",
       "sourceType": "repository",
       "sourceUrl": "https://github.com/HarzerHeribert/sterna",
       "sourceVisibility": "public",
@@ -1372,7 +1381,7 @@
       ]
     }
   ],
-  "revision": "2829a660e7e39a460bff774b026aa19de8b28c27",
+  "revision": "f720b205c16bac0742d873d9c7fde49d88221d9c",
   "schema": 1,
   "sources": [
     {
@@ -1383,7 +1392,7 @@
     },
     {
       "authentication": "none",
-      "sha256": "ede8c60a799986eb517b10ddc3dd42477a67cbdce5847b82d88bce7de99021ff",
+      "sha256": "5aed9af3e17773ea8f6f1c4c59ad32e98b48973b668b293ccc2a13ed298bae0a",
       "status": 200,
       "url": "https://api.github.com/users/HarzerHeribert/repos?type=owner&per_page=100&page=1"
     },
@@ -1479,7 +1488,7 @@
     },
     {
       "authentication": "none",
-      "sha256": "1d347ad6fb09847e105c051f95307abfa45d62dcba30bf6973d505c0b08727be",
+      "sha256": "69787768eca36596d13d7271eccc55be6504672254236efc676d4c62c341a974",
       "status": 200,
       "url": "https://api.github.com/repos/HarzerHeribert/HarzerHeribert"
     },
@@ -1533,7 +1542,7 @@
     },
     {
       "authentication": "none",
-      "sha256": "a84927e74601063d1444dab240de1d257182744c80c280cbb31ca7e5fd5405d4",
+      "sha256": "0a0ff49c170d4a30f44d02f9ffc345f0dd0f9ac138b477c2de57a23fd1411b03",
       "status": 200,
       "url": "https://api.github.com/repos/HarzerHeribert/sterna"
     },
@@ -1545,7 +1554,7 @@
     },
     {
       "authentication": "none",
-      "sha256": "783862c1a4c9d32c0540c98295d11f00e76209b12d72afc93abbfb78fca23884",
+      "sha256": "f26083395befc578f31ad4d1c4882d5c240cc4e974db8075afb736afad855848",
       "status": 200,
       "url": "https://api.github.com/repos/HarzerHeribert/sterna/releases?per_page=100&page=1"
     },
@@ -1569,7 +1578,7 @@
     },
     {
       "authentication": "none",
-      "sha256": "1b4de0e5e4fa7b0f870ed080ec3cc579b245cd6f5e3be9db9e2060fce8bf1870",
+      "sha256": "690e8400d6cdd49284104c3984e8ef4a3e0193c856dd6e9518213efa19421acc",
       "status": 200,
       "url": "https://api.github.com/users/HarzerHeribert/events/public?per_page=100&page=1"
     }
