@@ -82,7 +82,7 @@
       "sourceVisibility": "public"
     }
   ],
-  "generated": "2026-12-25T05:26:55Z",
+  "generated": "2026-12-25T17:26:02Z",
   "releases": [
     {
       "at": "2026-09-06T05:03:01Z",
@@ -1238,11 +1238,11 @@
       "description": "Codex and Gemini as Claude Code subagents: full agents on your own accounts, models ranked live by Artificial Analysis score",
       "languages": {
         "JavaScript": 67526,
-        "TypeScript": 117527
+        "TypeScript": 121357
       },
       "name": "chorus",
       "primaryLanguage": "TypeScript",
-      "pushedAt": "2026-12-25T00:40:22Z",
+      "pushedAt": "2026-12-25T14:44:12Z",
       "sourceType": "repository",
       "sourceUrl": "https://github.com/HarzerHeribert/chorus",
       "sourceVisibility": "public",
@@ -1323,7 +1323,7 @@
       },
       "name": "HarzerHeribert",
       "primaryLanguage": "Python",
-      "pushedAt": "2026-12-24T17:26:15Z",
+      "pushedAt": "2026-12-25T05:27:11Z",
       "sourceType": "repository",
       "sourceUrl": "https://github.com/HarzerHeribert/HarzerHeribert",
       "sourceVisibility": "public",
@@ -1435,7 +1435,7 @@
       ]
     }
   ],
-  "revision": "8f7d22bc2b6551dc8693d94c355fbf87406378a3",
+  "revision": "87047020e7baf6af3538372e03e6d0a884ba84a0",
   "schema": 1,
   "sources": [
     {
@@ -1446,7 +1446,7 @@
     },
     {
       "authentication": "none",
-      "sha256": "3830890f1826bec13cf36c8e15009924d455258e548644990de714e00be964cf",
+      "sha256": "3331521542e8357f520ba0507c3b16189c0f2d37752c6a2f038262470366619b",
       "status": 200,
       "url": "https://api.github.com/users/HarzerHeribert/repos?type=owner&per_page=100&page=1"
     },
@@ -1470,13 +1470,13 @@
     },
     {
       "authentication": "none",
-      "sha256": "78b133ae8f519e35ddf5dbfdba2d14f653086f5ff1555c1ef74cf62995a46d0a",
+      "sha256": "a670e15581418e4019f77770b488a28c548804b1a00a2ed3edcd50c048d211a9",
       "status": 200,
       "url": "https://api.github.com/repos/HarzerHeribert/chorus"
     },
     {
       "authentication": "none",
-      "sha256": "e60faf35beb5818acb6675a68918c8405b7c27d67dd1c0aa52416cf9ea6fa7ce",
+      "sha256": "a7b1055a797c6eb32c63935d0f4d528aa9b360420dab4feabfffb99c7aa19d2c",
       "status": 200,
       "url": "https://api.github.com/repos/HarzerHeribert/chorus/languages"
     },
@@ -1542,7 +1542,7 @@
     },
     {
       "authentication": "none",
-      "sha256": "41145d1ab3488234b66ec635cb67bfaa23e93d1e227cecb46f64269bbc7dceda",
+      "sha256": "840666569ac7eda89280a3d1b5892a3187671d4bb8c681e07f19c913b7f66486",
       "status": 200,
       "url": "https://api.github.com/repos/HarzerHeribert/HarzerHeribert"
     },
