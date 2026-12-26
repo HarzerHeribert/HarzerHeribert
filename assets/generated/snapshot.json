@@ -82,7 +82,7 @@
       "sourceVisibility": "public"
     }
   ],
-  "generated": "2026-12-26T05:26:11Z",
+  "generated": "2026-12-26T17:26:06Z",
   "releases": [
     {
       "at": "2026-09-06T05:03:01Z",
@@ -1217,6 +1217,15 @@
       "sourceUrl": "https://github.com/HarzerHeribert/sterna/releases/tag/v0.1.0-pre.106",
       "sourceVisibility": "public",
       "tag": "v0.1.0-pre.106"
+    },
+    {
+      "at": "2026-12-26T06:36:32Z",
+      "id": "498121452",
+      "repo": "sterna",
+      "sourceType": "release",
+      "sourceUrl": "https://github.com/HarzerHeribert/sterna/releases/tag/v0.1.0-pre.107",
+      "sourceVisibility": "public",
+      "tag": "v0.1.0-pre.107"
     }
   ],
   "renderer": "1.0.0",
@@ -1238,11 +1247,11 @@
       "description": "Codex and Gemini as Claude Code subagents: full agents on your own accounts, models ranked live by Artificial Analysis score",
       "languages": {
         "JavaScript": 67526,
-        "TypeScript": 121357
+        "TypeScript": 138855
       },
       "name": "chorus",
       "primaryLanguage": "TypeScript",
-      "pushedAt": "2026-12-25T14:44:12Z",
+      "pushedAt": "2026-12-26T16:05:01Z",
       "sourceType": "repository",
       "sourceUrl": "https://github.com/HarzerHeribert/chorus",
       "sourceVisibility": "public",
@@ -1323,7 +1332,7 @@
       },
       "name": "HarzerHeribert",
       "primaryLanguage": "Python",
-      "pushedAt": "2026-12-25T17:26:21Z",
+      "pushedAt": "2026-12-26T05:26:34Z",
       "sourceType": "repository",
       "sourceUrl": "https://github.com/HarzerHeribert/HarzerHeribert",
       "sourceVisibility": "public",
@@ -1383,7 +1392,7 @@
       },
       "name": "sterna",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-24T06:29:48Z",
+      "pushedAt": "2026-12-26T06:27:45Z",
       "sourceType": "repository",
       "sourceUrl": "https://github.com/HarzerHeribert/sterna",
       "sourceVisibility": "public",
@@ -1435,7 +1444,7 @@
       ]
     }
   ],
-  "revision": "414f3b12f558a2770ead16964c4b4dd6e55bf648",
+  "revision": "b6241133bc4c20b37d93e37206c5a86824a28722",
   "schema": 1,
   "sources": [
     {
@@ -1446,7 +1455,7 @@
     },
     {
       "authentication": "none",
-      "sha256": "a79c1e7e61fa16302fa9f92b184cd695ac05fe97f18ecbc9be11f70ce9d66f4b",
+      "sha256": "2eba297c08be3c43396a2bc528ed84d0bfaa38a818a5f89accb8aa4917ecd78d",
       "status": 200,
       "url": "https://api.github.com/users/HarzerHeribert/repos?type=owner&per_page=100&page=1"
     },
@@ -1470,13 +1479,13 @@
     },
     {
       "authentication": "none",
-      "sha256": "a670e15581418e4019f77770b488a28c548804b1a00a2ed3edcd50c048d211a9",
+      "sha256": "7fc5917dd971b4d7ac1e7db2126b28c08b8ea86c8910e820b9a25c38023fb6f1",
       "status": 200,
       "url": "https://api.github.com/repos/HarzerHeribert/chorus"
     },
     {
       "authentication": "none",
-      "sha256": "a7b1055a797c6eb32c63935d0f4d528aa9b360420dab4feabfffb99c7aa19d2c",
+      "sha256": "9cfab51cb9b6f0cb40c758e1b41f880fe55e4096b0a6baeafac1f4c2adf99f6b",
       "status": 200,
       "url": "https://api.github.com/repos/HarzerHeribert/chorus/languages"
     },
@@ -1542,7 +1551,7 @@
     },
     {
       "authentication": "none",
-      "sha256": "42e7fbacb1248de733ff7d9bc15237921ecfa4554639198d62c34f36a26124ef",
+      "sha256": "111099759495e2bbd40ce5f4371ac3c9f6d5151c6057b68b06875cdd19003ab5",
       "status": 200,
       "url": "https://api.github.com/repos/HarzerHeribert/HarzerHeribert"
     },
@@ -1596,7 +1605,7 @@
     },
     {
       "authentication": "none",
-      "sha256": "ead18447824f5a247b66d2ed7f6c53c4109e20c7134b56e550429829cfe875ae",
+      "sha256": "a93620e42636775399145b74d6d9ada1f2c5e765cd7f1f7acf4882049fd17883",
       "status": 200,
       "url": "https://api.github.com/repos/HarzerHeribert/sterna"
     },
@@ -1608,13 +1617,13 @@
     },
     {
       "authentication": "none",
-      "sha256": "4a82ebd958c53daa9b9c652a837d06c8049604c5d919223288e730bfa4308472",
+      "sha256": "b982e6e1079bf6cdf2eb955263b5fdd1ddbf03c9f217db4ac4e5c273a84540c3",
       "status": 200,
       "url": "https://api.github.com/repos/HarzerHeribert/sterna/releases?per_page=100&page=1"
     },
     {
       "authentication": "none",
-      "sha256": "6dbc66ae2bf321300cba529b82e04482bea7e59d4b2540c46e49a4fc5c7ef798",
+      "sha256": "7ceaa4c9dcaec6d879d62696d0d0c347efcca64c269d3799ae634789101efc6c",
       "status": 200,
       "url": "https://api.github.com/repos/HarzerHeribert/sterna/releases?per_page=100&page=2"
     },
